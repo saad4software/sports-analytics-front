@@ -1,0 +1,83 @@
+{
+  "brand": {
+    "name": "sports analytics"
+  },
+  "nav": {
+    "login": "Anmelden",
+    "logout": "Abmelden",
+    "switch_to_dark": "Zum dunklen Design wechseln",
+    "switch_to_light": "Zum hellen Design wechseln"
+  },
+  "home": {
+    "meta_title": "sports analytics | Frame-fur-Frame Sportanalyse",
+    "meta_description": "Lade Spielvideos hoch, definiere Teamfarben und prufe Frame fur Frame die Spielerzahlen mit farblich passenden Analysekurven.",
+    "eyebrow": "Video Intelligence fur Coaches und Analysten",
+    "hero_title": "Verwandle Spielaufnahmen in Frame-fur-Frame Teamprasenz.",
+    "hero_description": "Lade einen Spielzug hoch, wahle die Farbe jedes Teams und lass die Analyse-Pipeline die Spielerzahlen in jedem Frame erkennen. Sobald die Verarbeitung fertig ist, benachrichtigt sports analytics dich und offnet den synchronisierten Review.",
+    "primary_cta": "Analyse starten",
+    "secondary_cta": "Workflow ansehen",
+    "metrics": {
+      "players": {
+        "value": "2 Teams",
+        "label": "farblich verfolgt"
+      },
+      "frames": {
+        "value": "Frame",
+        "label": "genaue Prufung"
+      },
+      "alerts": {
+        "value": "Bereit",
+        "label": "Benachrichtigungen"
+      }
+    },
+    "preview": {
+      "status": "Verarbeitung abgeschlossen",
+      "frame": "Frame 1842 - 01:13",
+      "chart_title": "Spieler pro Frame",
+      "live": "Synchron",
+      "team_blue": "Blaues Team",
+      "team_red": "Rotes Team"
+    },
+    "workflow_eyebrow": "Analyse-Workflow",
+    "workflow_title": "Vom Rohvideo zu taktischen Signalen",
+    "steps": {
+      "upload": {
+        "icon": "i-lucide-upload-cloud",
+        "title": "Spielzug hochladen",
+        "description": "Sende den Videoclip mit Match-Kontext an die Backend-Verarbeitung."
+      },
+      "select": {
+        "icon": "i-lucide-palette",
+        "title": "Teamfarben auswahlen",
+        "description": "Ordne jede Seite einer Trikotfarbe zu, damit Kurven und Zahlen visuell zusammenpassen."
+      },
+      "notify": {
+        "icon": "i-lucide-bell-ring",
+        "title": "Benachrichtigung erhalten",
+        "description": "Erhalte eine Meldung, sobald die Frame-Analyse fur den Review bereit ist."
+      },
+      "review": {
+        "icon": "i-lucide-chart-spline",
+        "title": "Jeden Frame prufen",
+        "description": "Scrubbe durch das Match und vergleiche farbige Spielerzahl-Kurven im exakten Spielmoment."
+      }
+    }
+  },
+  "login": {
+    "meta_title": "Anmelden | sports analytics",
+    "meta_description": "Greife auf deinen sports analytics Workspace zu.",
+    "visual_title": "Spielerzahl-Kurven",
+    "visual_badge": "Review bereit",
+    "title": "Willkommen zuruck",
+    "description": "Melde dich an, um Spielvideos hochzuladen, Verarbeitungslaufe zu verwalten und fertige Analysen zu prufen.",
+    "email_label": "E-Mail",
+    "email_placeholder": "coach at example.com",
+    "password_label": "Passwort",
+    "password_placeholder": "Passwort eingeben",
+    "remember_label": "Angemeldet bleiben",
+    "forgot_password": "Passwort vergessen?",
+    "submit": "Anmelden",
+    "footer_text": "Neu bei sports analytics?",
+    "footer_action": "Zugang anfragen"
+  }
+}
